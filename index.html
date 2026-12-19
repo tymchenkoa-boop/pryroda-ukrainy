@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Відкрий красу природи України: Карпати, озера, степи, ліси та заповідники.">
+  <title>Природа України — краса, яку варто берегти</title>
+  <style>
+    :root{--green:#174b37;--green2:#28694d;--mint:#e7f0e8;--cream:#f7f6ef;--ink:#20332a;--gold:#e8bd65}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{position:absolute;top:0;left:0;width:100%;z-index:5;color:white}
+    nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+    .logo{font-weight:800;letter-spacing:.4px;font-size:1.12rem}.logo span{color:var(--gold)}
+    .links{display:flex;gap:25px;font-size:.94rem}.links a:hover{color:var(--gold)}
+    .menu{display:none;background:transparent;border:1px solid #ffffff80;color:white;border-radius:9px;padding:8px 12px;font-size:1.2rem}
+    .hero{min-height:690px;display:flex;align-items:center;color:white;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(7,34,25,.83),rgba(7,34,25,.23)),linear-gradient(0deg,rgba(7,34,25,.25),transparent 55%),url('https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=2000&q=85') center/cover}
+    .hero-content{padding:135px 0 90px;max-width:700px}.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:.78rem;color:var(--gold);font-weight:bold}
+    h1{font-size:clamp(2.7rem,6vw,5.6rem);line-height:1.04;margin:18px 0 22px;letter-spacing:-2px}
+    .hero p{font-size:1.15rem;max-width:570px;color:#f1f4ef}.btn{display:inline-block;background:var(--gold);color:#20332a;padding:13px 22px;border-radius:30px;font-weight:bold;margin-top:17px;transition:.2s}.btn:hover{transform:translateY(-3px);filter:brightness(1.05)}
+    section{padding:85px 0}.section-top{text-align:center;max-width:680px;margin:0 auto 42px}.section-top .eyebrow{color:var(--green2)}h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.15;margin:10px 0 14px;color:var(--green)}.section-top p{color:#65746b}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.intro-art{min-height:340px;border-radius:24px;background:linear-gradient(140deg,#a7c7a4,#416f55 55%,#214a3b);position:relative;overflow:hidden;display:flex;align-items:end;padding:28px;color:white}
+    .intro-art:before{content:"";position:absolute;width:360px;height:360px;border:1px solid #ffffff45;border-radius:50%;top:-110px;right:-70px;box-shadow:0 0 0 35px #ffffff12,0 0 0 70px #ffffff0d}
+    .intro-art strong{font-size:1.7rem;max-width:260px;position:relative}.intro-copy p{color:#5e6d64}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:white;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px #173d2910;transition:.25s}.card:hover{transform:translateY(-6px)}
+    .card-img{height:220px;background-size:cover;background-position:center}.card-body{padding:22px}.tag{font-size:.75rem;color:var(--green2);font-weight:bold;text-transform:uppercase;letter-spacing:1px}.card h3{color:var(--green);font-size:1.35rem;margin:8px 0}.card p{margin:0;color:#647168;font-size:.95rem}
+    .quote{background:var(--green);color:white;text-align:center;padding:70px 20px}.quote blockquote{max-width:850px;margin:auto;font-size:clamp(1.5rem,3vw,2.35rem);line-height:1.35;font-weight:600}.quote p{color:#c8d8cd;margin-bottom:0}
+    .tips{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.tip{padding:25px;background:var(--mint);border-radius:16px}.tip .num{font-size:1.8rem}.tip h3{margin:7px 0;color:var(--green)}.tip p{color:#607067;margin:0}
+    footer{background:#102f24;color:#dce8df;padding:35px 0;text-align:center}footer p{margin:5px;font-size:.9rem;color:#b7c9bd}
+    @media(max-width:760px){.links{display:none;position:absolute;top:70px;left:4%;right:4%;background:#123d2e;padding:18px;border-radius:14px;flex-direction:column;gap:12px}.links.open{display:flex}.menu{display:block}.hero{min-height:620px}.intro-grid{grid-template-columns:1fr;gap:25px}.cards,.tips{grid-template-columns:1fr}.card-img{height:240px}section{padding:65px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#">ЗЕЛЕНА <span>УКРАЇНА</span></a>
+      <button class="menu" id="menuBtn" aria-label="Відкрити меню">☰</button>
+      <div class="links" id="navLinks">
+        <a href="#about">Про природу</a><a href="#places">Мальовничі місця</a><a href="#care">Як берегти</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-content">
+      <div class="eyebrow">Наша земля · наше багатство</div>
+      <h1>Природа<br>України</h1>
+      <p>Від карпатських вершин до безкраїх степів, від тихих озер до могутнього Дніпра — відкривай красу рідного краю.</p>
+      <a class="btn" href="#places">Дослідити Україну ↓</a>
+    </div>
+  </section>
+  <section id="about">
+    <div class="wrap intro-grid">
+      <div class="intro-art"><strong>Кожен куточок природи — неповторний</strong></div>
+      <div class="intro-copy">
+        <div class="eyebrow">Різноманіття навколо нас</div>
+        <h2>Україна — країна дивовижних краєвидів</h2>
+        <p>На території України є гори, рівнини, ліси, степи, річки та озера. Кожен природний регіон має свій клімат, рослинний і тваринний світ.</p>
+        <p>Природа дарує нам чисте повітря, воду, їжу та натхнення. Тому важливо знати її багатства й дбайливо ставитися до довкілля.</p>
+      </div>
+    </div>
+  </section>
+  <section id="places" style="background:#edf1e9">
+    <div class="wrap">
+      <div class="section-top">
+        <div class="eyebrow">Мандруй та відкривай</div>
+        <h2>Мальовничі місця України</h2>
+        <p>Ось лише кілька природних перлин, які показують, наскільки різноманітна наша країна.</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="card-body"><div class="tag">Гори</div><h3>Українські Карпати</h3><p>Гірські вершини, полонини, смерекові ліси та чисті гірські потоки. Тут розташована найвища вершина України — Говерла.</p></div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="card-body"><div class="tag">Озера</div><h3>Шацькі озера</h3><p>Група мальовничих озер на Волині. Вони відомі чистою водою, сосновими лісами та багатим світом птахів.</p></div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="card-body"><div class="tag">Степи</div><h3>Український степ</h3><p>Просторі трав'янисті рівнини, де ростуть ковила та інші степові рослини, а мешкають численні комахи й птахи.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <div class="quote">
+    <blockquote>«Любити природу — означає берегти її не на словах, а щодня своїми вчинками».</blockquote>
+    <p>Почни з маленьких добрих справ</p>
+  </div>
+  <section id="care">
+    <div class="wrap">
+      <div class="section-top">
+        <div class="eyebrow">Відповідальність кожного</div>
+        <h2>Як ми можемо берегти природу?</h2>
+        <p>Навіть прості щоденні звички допомагають зберігати довкілля чистим і безпечним.</p>
+      </div>
+      <div class="tips">
+        <div class="tip"><div class="num">🌱</div><h3>Менше сміття</h3><p>Користуйся багаторазовими речами та сортуй відходи, якщо є така можливість.</p></div>
+        <div class="tip"><div class="num">💧</div><h3>Бережи воду</h3><p>Закривай кран, коли вода не потрібна, і не забруднюй водойми.</p></div>
+        <div class="tip"><div class="num">🌳</div><h3>Поважай живе</h3><p>Не руйнуй гнізда, не зривай рідкісні рослини та залишай після відпочинку чисте місце.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><strong>Зелена Україна</strong><p>Навчальний проєкт · Створено за допомогою штучного інтелекту</p><p>© 2026 · Бережімо природу разом!</p></div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn');
+  const navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>navLinks.classList.remove('open')));
+</script>
+</body>
+</html>
